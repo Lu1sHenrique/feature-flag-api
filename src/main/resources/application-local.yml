@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    username: USR_FEATURE_FLAG
+    password: "wbs6:}]x*Hj9;^%CiN"
+
+microsservicos:
+    rh-api:
+        url: http://api-gateway.intranet-d.sefa.pa.gov.br/rh-api
+
+api-gateway:
+    header-matricula: X-SEFA-Gwy-Usuario-Matricula
